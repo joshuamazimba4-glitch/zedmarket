@@ -154,7 +154,7 @@ export default function Home() {
         padding: "64px 24px 80px",
       }}>
         <h1 style={{ fontSize: "clamp(28px, 5vw, 52px)", fontWeight: "900", margin: "0 0 12px" }}>
-          Zambia's #1 <span style={{ color: "#f5c842" }}>Online Market</span>
+          Zambia&apos;s #1 <span style={{ color: "#f5c842" }}>Online Market</span>
         </h1>
         <p style={{ fontSize: "16px", color: "#a0c4ff", maxWidth: "520px", margin: "0 auto" }}>
           Find great deals on electronics, farms, vehicles, fashion &amp; more — right here in ZM.
